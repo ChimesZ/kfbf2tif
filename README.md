@@ -25,7 +25,7 @@ The sample file analyzed so far contains 7 channels:
 ## Files
 
 - `extract_kfbf_to_ome_tiff.py`: Main parser and exporter.
-- `KFB_FORMAT_SPEC.md`: Notes about the related `KFB` format used as a structural reference.
+- `KFBF_FORMAT_SPEC.md`: Working specification for the observed `KFBF` fluorescence variant.
 
 ## Requirements
 
